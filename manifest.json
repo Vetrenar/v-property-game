@@ -1,0 +1,9 @@
+{
+	"id": "v-property-match-game",
+	"name": "v-Property Match Game",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "A gamified way to study your notes by matching properties to files.",
+	"author": "Vetrenar",
+	"isDesktopOnly": false
+}
